@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matrizes Inversas</title>
+    <link rel="icon" href="imagens/LogoIFaba.png" type="">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        #exemploInversa {
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="bordas">
+        <div class="bordas">
+        <header><!--Inicio da parte fixa -> Cabeçalho do Site-->
+            <img src="imagens/LogoIf.png" alt="Logo do IFRS - Campus Erechim" width="300px">
+            <nav>
+                <div class="cabecalhoListas">
+                    <ul>
+                        <li><a href="index.html">Início</a></li>
+
+                        <li><a href="#">1º Ano</a>
+                            <ul class="submenu">
+                                <li><a href="#">1º Trimestre</a>
+                                    <ul class="subsubmenu">
+                                        <li><a
+                                                href="https://www.canva.com/design/DAGG8M0BJQ4/Ohgc6XfOS582JVkd2QHYRw/edit?utm_content=DAGG8M0BJQ4&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton">Link
+                                                Canva</a></li>
+                                    </ul>
+                                </li>
+
+                                <li><a href="#">2º Trimestre</a>
+                                    <ul class="subsubmenu">
+                                        <li><a href="1ano2triExponencial.html">F. Exponencial</a></li>
+                                        <li><a href="1ano2triLongaritma.html"> F. Logaritma</a></li>
+                                        <li><a href="1ano2triObservacoes.html">Observações</a></li>
+                                    </ul>
+                                </li>
+
+                                <li><a href="#">3º Trimestre</a>
+                                    <ul class="subsubmenu">
+                                        <li><a href="1ano3triFunMod.html">Função Modular</a></li>
+                                        <li><a href="1ano3triPA.html">Progressão Aritmética</a></li>
+                                        <li><a href="1ano3triPG.html">Progressão Geométrica</a></li>
+                                        <li><a href="1ano3triMatFinanceira.html">Matemática Financeira</a></li>
+                                        <li><a href="1ano3triObservacoes.html">Observações</a></li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </li>
+                        <li><a href="#">2º Ano</a>
+                            <ul class="submenu">
+                                <li><a href="#">1º Trimestre</a>
+                                    <ul class="subsubmenu">
+                                        <li><a href="2ano1triEstatisticaBasica.html">Estatística Básica</a></li>
+                                        <li><a href="2ano1triMatrizes.html">Matrizes</a></li>
+                                        <li><a href="2ano1triDeterminantes.html">Determinantes</a></li>
+                                        <li><a href="2ano1triObservacoes.html">Observações</a></li>
+                                    </ul>
+                                </li>
+                                <li><a href="#">2º Trimestre</a>
+                                    <ul class="subsubmenu">
+                                        <li><a href="2ano2triSistemasLineares.html">Sistemas Lineares</a></li>
+                                        <li><a href="2ano2triMatrizesInversas.html">Matrizes inversas</a></li>
+                                        <li><a href="2ano2triTrigonometria.html">Trigonometria nos Triângulos</a></li>
+                                        <li><a href="2ano2triObservações.html">Observações</a></li>
+                                    </ul>
+                                </li>
+                                <li><a href="#">3º Trimestre</a>
+                                    <ul class="subsubmenu">
+                                        <li><a href="2ano3triTrigonometriaLeis.html">Trigonometria num triângulo
+                                                qualquer(LEIS)</a></li>
+                                        <li><a href="2ano3triArcosAngulo.html">Arcos, ângulos e Ciclo trigonométrico
+                                            </a></li>
+                                        <li><a href="2ano3triFuncTrigonometricas.html">Funções trigonométricas </a></li>
+                                        <li><a href="2ano3triObservações.html">Observações </a></li>
+                                        <!--<li><a href="#">Conteúdo 2</a></li> -->
+                                    </ul>
+                                </li>
+                            </ul>
+                        </li>
+                        <li><a href="#">3º Ano</a>
+                            <ul class="submenu">
+                                <p id="textCancPort"><i>Para o Terceiro Ano, a professora optou por não dar continuidade para essa atividade. Como essa atividade deixará de ser avaliativa na escola, e com a chegada de vestibulares e ENEM, não será dado continuidade no site.</i></p>
+                            </ul>
+                        </li>
+                    </ul>
+
+                </div>
+            </nav>
+        </header> <!--Fim parte fixa -> Cabeçalho do Site-->
+
+        <center>
+            <h1>Matrizes Inversas</h1>
+        </center>
+
+        <section>
+            <h2>Definição</h2>
+            <p>
+                Dada uma matriz quadrada <b>A</b> de ordem n, chamamos de inversa de A uma matriz <b>A⁻¹</b>
+                tal que:
+            </p>
+            <p style="text-align:center;">A · A⁻¹ = A⁻¹ · A = I</p>
+            <p>em que o I é a matriz inversa</p>
+        </section>
+
+        <section>
+            <h2>Regra práticaa Inversa 2x2</h2>
+            <ol>
+                <li>Achar o determinante. Caso ele for 0, a matriz inversa não existe</li>
+                <li>Dividir todos os termos da matriz pelo determinante que foi encontrado anteriormente</li>
+                <li>Na diagonal secundária: multiplicar por (-1) </li>
+                <li>Na diagonal principal é preciso trocar de posição os dois elementos</li>
+            </ol>
+        </section>
+
+        <section>
+            <h2>Regra prática Inversa 3x3</h2>
+            <ol>
+                <li>Calcular o determinante</li>
+                <li>Repetir as duas primeiras colunas a direira. Repetir as duas primeiras linhas embaixo. Ainda ficará
+                    um quadrado 2x2 sem números, mas ai você repete os primeiros elementos da matriz alí, ou seja, o
+                    a11, a12, a21 e o a22. Dessa forma, irá formar uma matriz 5x5</li>
+                <li>Cancelar a 1° Linha e a 1° Coluna</li>
+                <li>Realizar varios determinantes 2x2 dentro da matriz gerada.(Abaixo tem uma foto explicando isso)</li>
+                <li>Montar uma matriz 3x3 a partir dos determinantes.</li>
+                <li>Dividir todos os elementos pelo determinante.</li>
+            </ol>
+            <img src="imagens/regraPraticaSistemaLinear3x3.jpg" width="500px" alt="">
+        </section>
+
+        <section>
+            <h2>Criptografia</h2>
+            <p>Para codificar uma mensagem:</p>
+            <p>N = A * M</p><br>
+            <p>N = mensagem criptografada</p>
+            <p>A = É uma matriz 2x2</p>
+            <p>M = Matriz inicial(sem estar criptografada)</p>
+            <p>Observação: Pra criptografia dar certo, a ordem da multiplicação das letras tem que ser igual a acima.
+                Caso seja mudada a ordem pra M * A, o resultado irá dar diferente, por causa do número de linhas. O M
+                pode ter X colunas, ou seja, pode ser 50 colunas como também 2. Como aprendemos trimestre passado na
+                parte de matrizes, quando vamos multiplicar matrizes precisamos cuidar o tamanho delas. Pra conseguirmos
+                multiplicar elas, a primeira matriz precisa ter o mesmo número de colunas do que a segunda matriz tem de
+                linhas. (a*b c*d, b=c)</p> <br>
+
+            <p>Para descodificar:</p>
+            <p>M = A -¹ * N</p> <br>
+
+            <p>Abaixo tem um video da plataforma do youtube explicando sobre:</p> <br>
+            <center><iframe width="354.5px" height="203.5px" src="https://www.youtube.com/embed/IWtx3PrDUZY"
+                    title="CRIPTOGRAFIA - Multiplicação de Matrizes com o professor Chiquinho" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></center>
+
+            <p>Para esse conteúdo não cheguei a anotar exemplos no caderno.</p>
+        </section>
+
+
+        <footer> <!--Tag rodapé -->
+            <p>&copy; 2025 Todos os direitos reservados.</p>
+            <p>Site desenvolvido pelo estudante Lucas André Both</p>
+
+            <p>Para entrar em contato: </p>
+            <ul class="redes_sociais">
+                <a href="mailto:2024302824@aluno.erechim.ifrs.edu.br" target="_blank">E-mail institucional</a>
+        </footer> <!--Fim rodapé-->
+
+    </div><!--Fim div bordas-->
+</body>
+
+</html>

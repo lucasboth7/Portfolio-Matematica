@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistemas Lineares</title>
+    <link rel="icon" href="imagens/LogoIFaba.png" type="">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        #divEquacoesLineares {
+            background-color: #3d3d3d;
+            padding: 5px;
+            border-radius: 5px;
+            padding-left: 30px;
+        }
+
+        #exemplosEquacoes {
+            padding: 5px;
+            border-radius: 5px;
+            padding-left: 30px;
+        }
+
+        .exemplo {
+            background-color: #3d3d3d;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+            color: white;
+            font-family: monospace;
+        }
+
+        h5 {
+            color: rgb(218, 218, 218);
+            margin-top: 0;
+            font-size: 19px;
+            padding-top: 10px;
+            padding-bottom: 6px;
+        }
+
+        #diminuirLetra {
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="bordas">
+        <div class="bordas">
+        <header><!--Inicio da parte fixa -> Cabeçalho do Site-->
+            <img src="imagens/LogoIf.png" alt="Logo do IFRS - Campus Erechim" width="300px">
+            <nav>
+                <div class="cabecalhoListas">
+                    <ul>
+                        <li><a href="index.html">Início</a></li>
+
+                        <li><a href="#">1º Ano</a>
+                            <ul class="submenu">
+                                <li><a href="#">1º Trimestre</a>
+                                    <ul class="subsubmenu">
+                                        <li><a
+                                                href="https://www.canva.com/design/DAGG8M0BJQ4/Ohgc6XfOS582JVkd2QHYRw/edit?utm_content=DAGG8M0BJQ4&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton">Link
+                                                Canva</a></li>
+                                    </ul>
+                                </li>
+
+                                <li><a href="#">2º Trimestre</a>
+                                    <ul class="subsubmenu">
+                                        <li><a href="1ano2triExponencial.html">F. Exponencial</a></li>
+                                        <li><a href="1ano2triLongaritma.html"> F. Logaritma</a></li>
+                                        <li><a href="1ano2triObservacoes.html">Observações</a></li>
+                                    </ul>
+                                </li>
+
+                                <li><a href="#">3º Trimestre</a>
+                                    <ul class="subsubmenu">
+                                        <li><a href="1ano3triFunMod.html">Função Modular</a></li>
+                                        <li><a href="1ano3triPA.html">Progressão Aritmética</a></li>
+                                        <li><a href="1ano3triPG.html">Progressão Geométrica</a></li>
+                                        <li><a href="1ano3triMatFinanceira.html">Matemática Financeira</a></li>
+                                        <li><a href="1ano3triObservacoes.html">Observações</a></li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </li>
+                        <li><a href="#">2º Ano</a>
+                            <ul class="submenu">
+                                <li><a href="#">1º Trimestre</a>
+                                    <ul class="subsubmenu">
+                                        <li><a href="2ano1triEstatisticaBasica.html">Estatística Básica</a></li>
+                                        <li><a href="2ano1triMatrizes.html">Matrizes</a></li>
+                                        <li><a href="2ano1triDeterminantes.html">Determinantes</a></li>
+                                        <li><a href="2ano1triObservacoes.html">Observações</a></li>
+                                    </ul>
+                                </li>
+                                <li><a href="#">2º Trimestre</a>
+                                    <ul class="subsubmenu">
+                                        <li><a href="2ano2triSistemasLineares.html">Sistemas Lineares</a></li>
+                                        <li><a href="2ano2triMatrizesInversas.html">Matrizes inversas</a></li>
+                                        <li><a href="2ano2triTrigonometria.html">Trigonometria nos Triângulos</a></li>
+                                        <li><a href="2ano2triObservações.html">Observações</a></li>
+                                    </ul>
+                                </li>
+                                <li><a href="#">3º Trimestre</a>
+                                    <ul class="subsubmenu">
+                                        <li><a href="2ano3triTrigonometriaLeis.html">Trigonometria num triângulo
+                                                qualquer(LEIS)</a></li>
+                                        <li><a href="2ano3triArcosAngulo.html">Arcos, ângulos e Ciclo trigonométrico
+                                            </a></li>
+                                        <li><a href="2ano3triFuncTrigonometricas.html">Funções trigonométricas </a></li>
+                                        <li><a href="2ano3triObservações.html">Observações </a></li>
+                                        <!--<li><a href="#">Conteúdo 2</a></li> -->
+                                    </ul>
+                                </li>
+                            </ul>
+                        </li>
+                        <li><a href="#">3º Ano</a>
+                            <ul class="submenu">
+                                <p id="textCancPort"><i>Para o Terceiro Ano, a professora optou por não dar continuidade para essa atividade. Como essa atividade deixará de ser avaliativa na escola, e com a chegada de vestibulares e ENEM, não será dado continuidade no site.</i></p>
+                            </ul>
+                        </li>
+                    </ul>
+
+                </div>
+            </nav>
+        </header> <!--Fim parte fixa -> Cabeçalho do Site-->
+
+        <center>
+            <h1>Sistemas Lineares</h1>
+        </center>
+
+        <h4>1. Equações Lineares</h4>
+        <p>Um sistema linear é um conjunto de equações lineares que possuem as mesmas incógnitas.
+            Nelas, as variáveis aparecem sempre com expoente 1 (sem quadrados, cubos ou multiplicações entre
+            incógnitas).
+            Não podem aparecer com incógnitas 2xy pois dai seria o termo misto.</p>
+
+        <div id="divEquacoesLineares">
+            <p><strong>Modelo geral:</strong> a₁x₁ + a₂x₂ + ... + aₙxₙ + b = 0</p>
+            <ul>
+                <li>a₁, a₂, aₙ são os coeficientes reais</li>
+                <li>x₁, x₂, xₙ são as incógnitas</li>
+                <li>b é o termo independente</li>
+            </ul>
+        </div>
+
+        <h5>Exemplos de equações lineares:</h5>
+        <ul>
+            <li>2x + 4y − z = 4</li>
+            <li>−3p + 4q − 1 = 0</li>
+        </ul>
+
+
+        <h5>Nao são lineares:</h5>
+        <ul>
+            <li><span title="Não é linear porque a incógnita está elevada ao quadrado">x² + y = 0 (Não é linear porque a
+                    incógnita está elevada ao quadrado)</span></li>
+            <li><span title="Não é linear porque envolve raiz quadrada da incógnita">√x + y = 5 (Não é linear porque
+                    envolve raiz quadrada da incógnita)</span></li>
+        </ul>
+        <br>
+        <p>Os sistemas mais conhecidos são a 2x2 e a 3x3, mas existem também como 4x2, 7x4, 8x1, entre outras pois um
+            sistema é formado por m x n. </p>
+        <p>m --> é o número de linhas</p>
+        <p>n --> número de coluna</p> <br>
+
+        <p>Segundo uma busca que eu fiz na IA da OpenIA(chatGPT), "se m>n geralmente o sistema é impossível (SI), porque
+            as equações extras podem contradizer as outras. Só terá solução se as equações extras forem proporcionais ou
+            combináveis com as anteriores." <br> Se n > m "o sistema pode ter infinitas soluções (SPI), porque
+            não há equações suficientes para determinar todos os valores." <br> Se m = n "geralmente é SPD se o sistema
+            for consistente, mas também pode ser SI ou SPI, dependendo das equações." </p>
+
+        <h5>Interpretação geométrica das equações lineares</h5>
+
+        <p>Equações com 2 incógnitas representam retas no plano.
+            Suas soluções são infinitos pontos (x,y) que formam essa reta.</p>
+        <figure>
+            <img src="imagens/interpretaçõesGeometricasSistLineares.png" alt="" width="300px">
+            <figcaption><i>Imagem retirada do material da Professora - MD4_-_Sistemas_Lineares</i></figcaption>
+        </figure> <br>
+
+        <p>Equações com 3 incógnitas representam planos no espaço. Suas soluções são infinitos pontos (x,y,z) que formam
+            esse plano.</p>
+        <figure>
+            <img src="imagens/interpretaçõesGeometricasSistLineares3incognita.png" alt="" width="300px">
+            <img src="imagens/exemploInterpretaçõesGeometricasSistLineares3incognita.png.jpg" alt="" width="200px">
+            <figcaption><i>Imagem retirada do material da Professora - MD4_-_Sistemas_Lineares exceto a foto do
+                    caderno</i></figcaption>
+        </figure>
+
+        <h4>2. Sistemas Lineares</h4>
+        <p>Um sistema linear é um conjunto de equações lineares com as mesmas incógnitas.</p>
+        <h5>Classificação:</h5>
+        <ul>
+            <li><strong>SPD</strong> – Sistema Possível e Determinado → é de uma única solução</li>
+            <p id="diminuirLetra">Ou seja, X terá um único valor, Y terá um único valor e assim por diantes</p>
+
+            <li><strong>SPI</strong> – Sistema Possível e Indeterminado → tem infinitas soluções </li>
+            <p id="diminuirLetra">X pode ter vários valores combinamos com o valor de Y. </p>
+
+            <li><strong>SI</strong>– Sistema Impossível → não tem solução </li>
+        </ul>
+
+        <h4>3. Sistemas Lineares 2x2</h4>
+
+        <figure>
+            <img src="imagens/exemploSistemaLinear2x2.jpg" width="280px" alt="">
+            <figcaption>Exemplo de sistema linear 2x2</figcaption>
+        </figure>
+
+        <p>Podemos resolvê-los pelos seguintes métodos:</p>
+        <ul>
+            <figure>
+                <li><strong>Substituição</strong> – isola-se uma incógnita e substitui-se na outra equação.</li>
+                <img src="imagens/sistema2x2Substituição.jpg" width="300px">
+                <figcaption>Primeiro, isolei o x da segunda equação e acabou resultando em (x = y − 3). Após isso, eu
+                    substituí esse valor na primeira linha. Assim, obtive uma equação só em y, que resultou em y=5.
+                    Depois, substituí de volta e encontrei x=2. Como existe uma única solução, o sistema é possível e
+                    determinado (SPD).</figcaption>
+            </figure>
+
+
+            <br>
+            <figure>
+                <li><strong>Adição</strong> – manipula-se as equações para cancelar uma das incógnitas.</li>
+                <img src="imagens/sistema2x2Adicao.jpg" width="300px" alt="">
+                <figcaption>Usei o método da adição. Ao comparar as equações, percebi que a segunda era um
+                    múltiplo da primeira(o triplo). Isso significa que as duas representam a mesma reta, logo, tem
+                    infinitos
+                    pontos em comum. Por isso, o sistema é SPI.</figcaption>
+            </figure>
+        </ul>
+
+        <br>
+        <h5>Interpretação geométrica:</h5>
+        <ul>
+            <li>Retas concorrentes → SPD</li>
+            <li>Retas coincidentes → SPI</li>
+            <li>Retas paralelas → SI</li>
+        </ul>
+
+        <h4>4. Relação entre Sistemas e Matrizes</h4>
+        <p>O determinante da matriz dos coeficientes indica o tipo de solução:</p>
+        <ul>
+            <li>Se det(A) ≠ 0 → SPD</li>
+            <li>Se det(A) = 0 → SPI ou SI </li>
+        </ul>
+
+        <h4>5. Sistemas Lineares 3x3</h4>
+        <p>São sistemas com 3 equações e 3 incógnitas(letras), representando três planos no espaço.</p>
+        <h5>Possibilidades:</h5>
+        <ul>
+            <li>SPD → único ponto de interseção</li>
+            <li>SPI → infinitas soluções (reta ou plano em comum)</li>
+            <li>SI → nenhum ponto em comum</li>
+        </ul>
+
+        <h3>Métodos de resolução: </h3>
+        <ul>
+            <li>Substituição</li>
+            <li>Escalonamento</li>
+        </ul>
+
+        <h4>6. Métodos de Resolução</h4>
+        <p>Um sistema linear pode ser resolvido de diferentes maneiras. Abaixo tem os três que aprendemos em aula. </p>
+        <br>
+
+        <h5>Método da Substituição</h5> <br>
+        <p>Isola-se uma incógnita em uma equação e substitui-se na outra.</p>
+        <div class="exemplo">
+            Sistema: <br>
+            { x + y = 10 <br>
+            { 2x − y = 4 <br><br>
+            1) Da primeira: x = 10 − y <br>
+            2) Substituímos: 2(10 − y) − y = 4 → 20 − 3y = 4 <br>
+            3) y = 16/3 <br>
+            4) x = 14/3 <br><br>
+            Solução: (x, y) = (14/3, 16/3)
+        </div>
+
+        <br>
+        <h5>Método da Adição</h5>
+        <p>Manipula-se as equações de modo que, somando ou subtraindo, uma incógnita vai desaparecer</p>
+        <div class="exemplo">
+            Sistema: <br>
+            { x + y = 10 <br>
+            { 2x − y = 4 <br><br>
+            Somando: (x + y) + (2x − y) = 14 <br>
+            3x = 14 → x = 14/3 <br>
+            Substituindo: y = 16/3 <br><br>
+            Solução: (x, y) = (14/3, 16/3)
+        </div>
+
+        <br>
+        <h5>Método do Escalonamento</h5>
+        <p>Transforma o sistema em forma escalonada (triangular), resolvendo de baixo para cima.</p>
+
+        <p>Passo a passo do Escalonamento:</p>
+        <ol>
+            <li>Escrever a matriz completa</li>
+            <li>Deixar o a11 = 1 (isso é uma sugestão da professora)</li>
+            <li>Zerar os termos a21, a31 e a32</li>
+        </ol>
+        <div class="exemplo">
+            Sistema (A): <br>
+            { 4x − 3y + z = 3 <br>
+            { 3x + y + 4z = −1 <br>
+            { 5x − 2y + 3z = 2 <br><br>
+
+            <img src="imagens/escalonamentoPasso1.jpg" width="300px" alt="Primeiro passo do escalonamento">
+
+            <img src="imagens/escalonamentoPasso2.jpg" width="300px" alt="Segundo passo do escalonamento"> <br>
+
+            <img src="imagens/escalonamentoPasso3.jpg" alt="" width="300px">
+
+            <img src="imagens/escalonamentoPasso4.jpg" alt="Quarto passo do escalonamento" width="300px"> <br>
+
+            Após escalonamento (B): <br>
+            { 4x − 3y + z = 3 <br>
+            { x -y = −2 <br>
+            { 0 = 0 <br><br>
+            Resolução: 0 = 0 <br>
+            Sistema SPI <br> <br>
+
+            <i>Exemplo 6 realizado em aula.</i>
+            <p>Abaixo tem um video da plataforma do youtube do professor Sandro Curió, em que ele explica o
+                escalonamento em forma de vídeo, talvez deixe mais claro como resolver.</p>
+            <center><iframe width="354.5px" height="203.5px" src="https://www.youtube.com/embed/hP59QyuhTbc"
+                    title="Rápido e Fácil | Sistemas Lineares 3 x 3 | Escalonamento" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></center>
+
+        </div>
+
+
+
+
+        <footer> <!--Tag rodapé -->
+            <p>&copy; 2025 Todos os direitos reservados.</p>
+            <p>Site desenvolvido pelo estudante Lucas André Both</p>
+
+            <p>Para entrar em contato: </p>
+            <ul class="redes_sociais">
+                <a href="mailto:2024302824@aluno.erechim.ifrs.edu.br" target="_blank">E-mail institucional</a>
+        </footer> <!--Fim rodapé-->
+
+    </div><!--Fim div bordas-->
+</body>
+
+</html>
