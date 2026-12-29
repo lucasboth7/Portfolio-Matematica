@@ -1,4 +1,4 @@
-﻿# Portfolio Matematica
+# Portfólio de Matemática
 
 O portfólio de matemática é uma forma de avaliar o aprendizado e as conquistas de um aluno ao longo de cada trimestre. Ele serve como um espaço no qual o estudante pode aprofundar seus conhecimentos, refletir sobre os conteúdos estudados e registrar as dificuldades encontradas durante o processo de aprendizagem.
 
